@@ -5,7 +5,7 @@ import { OpenAI } from "openai";
 
 const client = new OpenAI({
   baseURL: "https://generativelanguage.googleapis.com/v1beta/openai/",
-  apiKey: "AIzaSyDsZTbciHKxid5lXnumLV9zdFBoTc0hnvM",
+  apiKey: process.env.GEMINI_API_KEY,
 });
 
 const mem = new Memory({
